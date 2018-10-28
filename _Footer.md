@@ -1,1 +1,1 @@
-[Inicio](/) | Carlos Serrano
+[Inicio](https://github.com/carloseducacion/ProgramacionCCFF/wiki) | Carlos Serrano
