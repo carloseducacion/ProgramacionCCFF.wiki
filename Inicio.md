@@ -1,1 +1,0 @@
-# Guía paso a paso de cómo elaborar una programación por competencias (Andalucía)
