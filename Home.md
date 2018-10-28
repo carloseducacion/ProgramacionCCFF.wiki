@@ -9,3 +9,6 @@ Por tanto, es importante que la conozcamos bien e identifiquemos sus principales
   *  Objetivos generales relacionados con el módulo
   *  Competencias Profesionales, Personales y Sociales relacionadas con el módulo
   *  Líneas de actuación
+
+> Una vez tenemos controlada la Orden podemos comenzar a realizar la programación.
+> [Paso 1: Contextualización.](introduccion)
