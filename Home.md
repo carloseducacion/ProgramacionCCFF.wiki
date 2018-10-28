@@ -11,4 +11,7 @@ Por tanto, es importante que la conozcamos bien e identifiquemos sus principales
   *  Líneas de actuación
 
 > Una vez tenemos controlada la Orden podemos comenzar a realizar la programación.
+> Nota: antes de empezar, a lo largo de esta guía existen dos tipos de informaciones:
+* Las que aparecen de color normal que es texto que se copia y pega en el apartado tal cual (justo como lo que estás leyendo ahora mismo)
+> * Las que aparecen de color más claro que son comentarios o notas aclaratorias (justo como lo que estás leyendo ahora mismo).
 > [Paso 1: Contextualización.](https://github.com/carloseducacion/ProgramacionCCFF/wiki/1.Contextualizaci%C3%B3n)
