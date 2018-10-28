@@ -1,4 +1,4 @@
-# Guía de cómo programar por competencias en Ciclos Formativos (Andalucía)
+# Guía para programar por competencias en Ciclos Formativos (Andalucía)
 * [Paso 1 Contextualización](https://github.com/carloseducacion/ProgramacionCCFF/wiki/1.Contextualizaci%C3%B3n)
 * [Paso 2 Competencias y Objetivos](https://github.com/carloseducacion/ProgramacionCCFF/wiki/2.-Competencias-y-Objetivos-Generales)
 * [Paso 3 Resultados de Aprendizaje](https://github.com/carloseducacion/ProgramacionCCFF/wiki/3.-Resultados-de-Aprendizaje)
