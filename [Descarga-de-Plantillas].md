@@ -21,4 +21,4 @@
 
 ***
 
-_Estos materiales están elaborados a partir del curso para profesorado impartido en el CEP de Córdoba. Concretamente, en el curso denominado DISEÑO DE PROGRAMACIONES Y EVALUACIÓN POR COMPETENCIAS EN FP, impartido por Florentino Santos Porras. Esta guía solo está destinada a la divulgación. Puedes ponerte en contacto con el autor: [carlosserrano.edu@gmail.com](mailto:carlosserrano.edu@gmail.com)_
+
