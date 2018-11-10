@@ -6,6 +6,7 @@
 * [Paso 5 Contenidos básicos](https://github.com/carloseducacion/ProgramacionCCFF/wiki/5.-Contenidos-B%C3%A1sicos)
 * [Paso 6 Estructura de Aprendizaje](https://github.com/carloseducacion/ProgramacionCCFF/wiki/6.-Estructura-de-Aprendizaje)
 * [Paso 7 Unidades de Aprendizaje](https://github.com/carloseducacion/ProgramacionCCFF/wiki/7.-Unidades-de-Aprendizaje)
+* [Paso 8 Otros](https://github.com/carloseducacion/ProgramacionCCFF/wiki/8.-Otros)
 
 ***
 
